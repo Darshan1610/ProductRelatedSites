@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "bsone-linked-sites-client-side-solution",
+    "id": "748330a2-590b-4634-b88c-d48fb422b612",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "bsone-linked-sites description"
+      },
+      "longDescription": {
+        "default": "bsone-linked-sites description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "bsone-linked-sites Feature",
+        "description": "The feature that activates elements of the bsone-linked-sites solution.",
+        "id": "baa42957-ccbd-4fed-a208-a53eed8591a1",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bsone-linked-sites.sppkg"
+  }
+}
